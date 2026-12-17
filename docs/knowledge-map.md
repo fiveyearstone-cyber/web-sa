@@ -14,10 +14,12 @@ Mục đích: liệt kê **đầy đủ** các chủ đề cần học để kh�
 ## 0. Bức tranh toàn cảnh
 - [~] Hệ sinh thái .NET: .NET, ASP.NET Core, EF Core, C# — vai trò từng mảnh
 - [~] HTTP: request/response, method, status code, header, body, statelessness — idempotent còn yếu (xem log)
-- [ ] REST & thiết kế API: resource, URI, idempotency, versioning (tổng quan) — *đang học (Bài 2): đã học resource/URI/method; idempotent còn yếu; chưa học status code, hành động không phải CRUD, versioning, phân trang, ProblemDetails*
+- [~] REST & thiết kế API: resource, URI, idempotency, versioning (tổng quan) — *đang học (Bài 2): đã giảng cả Phần A (status code, hành động không phải CRUD, versioning, phân trang, ProblemDetails); idempotent và phân biệt gửi lại/sửa đồng thời còn yếu; chờ bài tập, 5 câu kiểm tra, R1*
 - [~] Một request đi qua hệ thống backend thế nào (từ client → Kestrel → middleware → endpoint → database → response) — đã nắm mô hình củ hành và short-circuit
-- [ ] Tổng quan kiến trúc phần mềm & vì sao cần kiến trúc — *đang học (Bài 2 Phần B): đã giảng, chờ kiểm tra*
-- [ ] Phân tích nghiệp vụ e-commerce: các module, actor, use case chính
+- [~] Tổng quan kiến trúc phần mềm & vì sao cần kiến trúc — *đang học (Bài 2 Phần B): đã kiểm tra 5 câu; còn yếu cohesion, cách giữ khả năng tách module; chờ sơ đồ phụ thuộc, R2*
+- [~] Phân tích nghiệp vụ e-commerce: các module, actor, use case chính — *đang học (Bài 2 Phần C): actor, use case đạt; chia module chưa tự làm; luồng đặt hàng và trạng thái đơn đạt*
+- [~] Database tổng quan: bảng, khoá, ràng buộc, transaction/ACID, index, SQL vs NoSQL — *đã giảng (Bài 3 Phần A), chưa thực hành, chưa kiểm tra*
+- [~] DDD tổng quan: ngôn ngữ chung, bounded context, entity, value object, aggregate, domain event — *đã giảng (Bài 3 Phần B), chưa kiểm tra*
 
 ## 1. Nền tảng .NET
 - [ ] .NET là gì: runtime, SDK, BCL; .NET Framework vs .NET (Core) — lịch sử

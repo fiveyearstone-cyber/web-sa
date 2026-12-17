@@ -1,0 +1,25 @@
+Phần B, BT3
+1. Lớp đơn hàng (Order), cùng quy tắc "chỉ được huỷ khi đơn chưa giao".
+xếp vào project Domain: đây là nghiệp vụ hủy đơn hàng
+2. Kiểu tiền tệ (Money: số tiền + loại tiền), không cho cộng hai loại tiền khác nhau.
+xếp vào Domain: Đây là nghiệp vụ cộng loại tiền
+3. Use case "Đặt hàng": lấy giỏ hàng, kiểm tra tồn kho, tạo đơn, lưu đơn, gửi email xác nhận.
+xếp vào application: Đây là điều phối các bước nghiệp vụ thực hiện 1 usecase
+4. Interface kho lưu đơn hàng (IOrderRepository): "lấy đơn theo id", "lưu đơn"
+đặt ở domain: nghiệp vụ lưu kho yêu cầu
+5. Lớp cài đặt kho lưu đơn hàng bằng EF Core + PostgreSQL.
+đặt ở Infrastructure: lớp thể hiện bằng công nghệ nhất định
+6. DbContext và cấu hình ánh xạ bảng (tên bảng, cột, khoá).
+đặt ở Infrastructure: tôi chưa giải thích được
+7. Interface gửi email (IEmailSender).
+đặt ở domain: nghiệp vụ gửi mail yêu cầu
+8. Lớp gửi email qua SMTP.
+đặt ở Infrastructure: lớp triển khai cụ thể gửi mail qua SMTP
+9. Endpoint nhận POST /orders.
+đặt ở API: đây là lớp tiêu thụ dữ liệu
+10. DTO request của API đặt hàng (danh sách sản phẩm + số lượng + địa chỉ giao).
+đặt ở API: lớp yêu cầu dữ liệu cho response API
+11. Middleware bắt exception và trả về ProblemDetails.
+tôi ko biết, middleware có phải ở infrastructure vì đây là lớp thực thi một việc cụ thể
+12. Nơi đăng ký DI cho toàn ứng dụng (ghép mỗi interface với lớp cài đặt của nó).
+cũng như câu 11?
